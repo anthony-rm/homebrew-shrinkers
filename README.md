@@ -1,12 +1,13 @@
 # homebrew-shrinkers
 
-Homebrew tap for [Shrinkers](https://github.com/anthony-rm/shrinkers).
+This tap has moved to the [Lightfast tap](https://github.com/anthony-rm/lightfast).
 
 ```bash
-brew tap anthony-rm/shrinkers
-brew trust --cask anthony-rm/shrinkers/shrinkers
-brew install --cask anthony-rm/shrinkers/shrinkers
+brew untap anthony-rm/shrinkers
+brew tap anthony-rm/lightfast
+brew trust --cask anthony-rm/lightfast/shrinkers
+brew install --cask anthony-rm/lightfast/shrinkers
 ```
 
-Shrinkers is ad-hoc signed and not notarized by Apple: the first launch needs
-System Settings → Privacy & Security → Open Anyway.
+Existing installs from this tap keep working, but new releases are published
+from `anthony-rm/lightfast`.
